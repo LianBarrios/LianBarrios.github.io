@@ -22,6 +22,7 @@
             max-width: 800px;
             margin: 0 auto;
             color: white;
+            animation: aparecer 3s ease;
         }
 
         .tarjeta img {
@@ -71,6 +72,13 @@
             padding: 25px;
             width: 200px;
             font-size: 16px;
+            transition: transform 0.7s ease;
+            cursor: pointer;
+        }
+
+        .proyecto-tarjeta:hover{
+            transform: scale(1.1);
+
         }
 
         .proyecto-tarjeta span {
@@ -78,10 +86,21 @@
             display: block;
             margin-bottom: 10px;
         }
+
+        @keyframes aparecer {
+            from {
+                opacity: 0;
+                transform: translateY(30px)
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+
+            }
+        }
     </style>
 </head>
 <body>
-
     <div class="tarjeta">
         <img src="foto.jpg" alt="Mi foto">
         <div>
